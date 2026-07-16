@@ -17,6 +17,12 @@
 
 ---
 
+# 🚀 Live Demo
+🌐*Interactive Streamlit Dashboard:* 
+[https://customer-funnel-analytics.streamlit.app/](https://financial-risk-loan-portfolio-analysis.streamlit.app/)
+
+---
+
 # 📌 Project Overview
 
 This project demonstrates a complete end-to-end Data Analytics workflow using a **Financial Risk & Loan Portfolio Dataset**.
