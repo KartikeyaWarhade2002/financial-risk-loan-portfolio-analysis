@@ -149,17 +149,21 @@ These visualizations provide quick insights into portfolio health, customer risk
 
 ---
 
-## Overall Loan Portfolio
+## Loan Default Distribution
 
-Provides an overview of the loan portfolio by comparing total customers, defaulters and the overall default rate.
+Provides an overall view of the loan portfolio by comparing defaulted and non-defaulted customers.
 
-![Overall Portfolio](charts/01_overall_portfolio.png)
+This visualization gives stakeholders an immediate understanding of portfolio health and highlights the overall default percentage before exploring detailed risk factors.
+
+![Loan Default Distribution](charts/01_default_distribution.png)
 
 ---
 
 ## Default Rate by Income Group
 
 Compares loan default rates across different monthly income groups to identify income-related credit risk.
+
+Lower-income groups generally exhibit higher default rates, helping financial institutions design risk-based lending strategies.
 
 ![Income Risk](charts/02_income_default.png)
 
@@ -169,6 +173,8 @@ Compares loan default rates across different monthly income groups to identify i
 
 Shows how customer age influences repayment behaviour and loan default risk.
 
+This analysis helps identify which age segments carry greater credit risk and supports age-based credit policy decisions.
+
 ![Age Risk](charts/03_age_default.png)
 
 ---
@@ -177,7 +183,19 @@ Shows how customer age influences repayment behaviour and loan default risk.
 
 Analyzes how credit utilization levels impact loan default probability.
 
+Customers with higher utilization ratios demonstrate significantly higher default rates, making this an important credit risk indicator.
+
 ![Credit Utilization](charts/04_credit_utilization.png)
+
+---
+
+## Debt Ratio Risk
+
+Evaluates how increasing debt burden influences loan default rates.
+
+This visualization helps assess customers' financial leverage and supports more informed lending decisions.
+
+![Debt Ratio](charts/05_debt_ratio.png)
 
 ---
 
@@ -185,16 +203,9 @@ Analyzes how credit utilization levels impact loan default probability.
 
 Highlights the relationship between historical late payments and future loan defaults.
 
-![Payment History](charts/05_payment_history.png)
+Past repayment behaviour is one of the strongest predictors of future defaults, making payment history a critical risk assessment factor.
 
----
-
-## Real Estate Loan Risk
-
-Evaluates how real estate loan ownership affects portfolio risk.
-
-![Real Estate Loans](charts/06_real_estate_loans.png)
-
+![Payment History](charts/06_payment_history.png)
 ---
 
 # 📊 Microsoft Excel Analysis
