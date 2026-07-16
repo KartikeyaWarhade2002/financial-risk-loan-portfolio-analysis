@@ -58,7 +58,9 @@ This project answers key business questions such as:
 
 # 📂 Dataset
 
-**Dataset:** Financial Risk & Loan Portfolio Dataset
+**Dataset:** Give Me Some Credit (2011 Kaggle Competition Dataset)
+
+The Give Me Some Credit dataset was released as part of Kaggle's 2011 credit risk prediction competition. It contains customer financial information used to predict the probability of loan default, making it well suited for credit risk assessment, portfolio analysis and financial analytics.
 
 The dataset contains information about:
 
@@ -71,7 +73,7 @@ The dataset contains information about:
 - Open Credit Lines
 - Real Estate Loans
 
-### Dataset Highlights
+Dataset Highlights:
 
 - 150,000 Loan Applicants
 - Credit Risk Indicators
@@ -79,7 +81,6 @@ The dataset contains information about:
 - Customer Demographics
 - Loan Performance Data
 - Portfolio Risk Information
-
 ---
 
 # 🛠 Tech Stack
