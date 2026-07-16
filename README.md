@@ -19,7 +19,7 @@
 
 # 🚀 Live Demo
 🌐*Interactive Streamlit Dashboard:* 
-[https://customer-funnel-analytics.streamlit.app/](https://financial-risk-loan-portfolio-analysis.streamlit.app/)
+https://financial-risk-loan-portfolio-analysis.streamlit.app/
 
 ---
 
